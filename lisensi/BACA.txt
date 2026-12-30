@@ -1,0 +1,3 @@
+Mesin suara: model Supertonic 3 (Supertone Inc.), lisensi OpenRAIL-M: https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE
+Lisensi ini memuat batasan penggunaan. Baca dulu sebelum membagikan atau menjual ulang mesin suaranya.
+Kode Supertonic: MIT. sherpa-onnx: Apache 2.0. lamejs: lihat lamejs.txt. Font Unbounded: SIL OFL 1.1.
