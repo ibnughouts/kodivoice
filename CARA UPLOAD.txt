@@ -1,0 +1,11 @@
+kodivoice untuk website
+
+1. Upload semua isi folder ini ke hosting (misalnya public_html di cPanel, atau tarik foldernya ke Netlify).
+   index.html harus berada di folder utama website. Folder "mesin" jangan dipisahkan.
+2. Pastikan alamat website memakai https://
+3. Buka index.html dengan editor teks, cari og:image, lalu ganti "og-image.jpg"
+   dengan alamat lengkap, misalnya https://domainanda.com/og-image.jpg
+4. Buka websitenya, tekan "Buat suara", lalu coba unduh WAV dan MP3.
+
+Mesin suara diambil dari CDN jsDelivr atau unpkg. Kalau CDN gagal, folder "mesin" di hosting Anda dipakai.
+Baca folder "lisensi" sebelum menjual atau membagikan ulang.
